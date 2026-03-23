@@ -1,0 +1,73 @@
+body{
+font-family:Arial;
+text-align:center;
+background:linear-gradient(to right,#89f7fe,#66a6ff);
+}
+
+h1{
+color:white;
+}
+
+input{
+padding:10px;
+font-size:16px;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+font-size:16px;
+border:none;
+border-radius:6px;
+background:#333;
+color:white;
+}
+
+.spinBtn{
+font-size:22px;
+background:#e63946;
+}
+
+.wheel-container{
+position:relative;
+display:inline-block;
+margin-top:20px;
+}
+
+canvas{
+border-radius:50%;
+border:6px solid black;
+background:white;
+}
+
+.pointer{
+width:0;
+height:0;
+border-left:15px solid transparent;
+border-right:15px solid transparent;
+border-bottom:25px solid black;
+position:absolute;
+top:-20px;
+left:50%;
+transform:translateX(-50%);
+}
+
+#result{
+margin-top:20px;
+color:white;
+}
+
+#celebration{
+font-size:40px;
+animation:pop 1s infinite;
+}
+
+.hidden{
+display:none;
+}
+
+@keyframes pop{
+0%{transform:scale(1)}
+50%{transform:scale(1.3)}
+100%{transform:scale(1)}
+}

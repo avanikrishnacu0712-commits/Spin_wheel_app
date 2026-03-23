@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Decision Spinner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎡 Decision Spinner</h1>
+
+<div class="controls">
+
+<input id="itemInput" placeholder="Enter task or name">
+<button onclick="addItem()">Add</button>
+<button onclick="resetWheel()">Reset</button>
+
+</div>
+
+<div class="wheel-container">
+
+<canvas id="wheel" width="350" height="350"></canvas>
+
+<div class="pointer"></div>
+
+</div>
+
+<button class="spinBtn" onclick="spinWheel()">SPIN</button>
+
+<h2 id="result"></h2>
+
+<div id="celebration" class="hidden">🎉🎉🎉</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
